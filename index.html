@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elman Ahmed Emil - Portfolio</title>
+  <style>
+    /* ====== Global Styles ====== */
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #f7f7f7;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    /* ====== Navigation Bar ====== */
+    nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #0078d4;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 20px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* ====== Flexbox Section ====== */
+    .container {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      flex-wrap: wrap;
+      margin: 60px auto;
+      width: 90%;
+      max-width: 1100px;
+      background-color: white;
+      border-radius: 12px;
+      padding: 40px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .text-section {
+      flex: 1;
+      min-width: 280px;
+      padding: 20px;
+    }
+
+    .text-section h1 {
+      color: #0078d4;
+      font-size: 28px;
+    }
+
+    .text-section p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .image-section {
+      flex: 1;
+      min-width: 280px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .image-section img {
+      max-width: 80%;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* ====== Footer ====== */
+    footer {
+      text-align: center;
+      background-color: #0078d4;
+      color: white;
+      padding: 15px;
+      font-size: 14px;
+      margin-top: 40px;
+    }
+
+    /* ====== Responsive Design ====== */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- ====== Navigation Menu ====== -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ====== Flexbox Layout Section ====== -->
+  <section class="container" id="home">
+    <div class="text-section">
+      <h1>Hello, I'm Elman Ahmed Emil</h1>
+      <p>
+        I’m a student of Industrial Information Technology at LAB University of Applied Sciences. 
+        My goal is to build innovative, efficient, and creative technological solutions. 
+        This portfolio website will present my background, projects and contact information.
+      </p>
+
+      <!-- Explanation for the teacher -->
+      <p style="font-size: 13px; color: gray;">
+        <i>
+        Layout explanation: This section uses Flexbox to align text and image side by side.
+        The <code>justify-content</code> and <code>align-items</code> properties make the layout 
+        responsive and balanced. On smaller screens, the layout stacks vertically using 
+        <code>flex-direction: column</code>.
+        </i>
+      </p>
+    </div>
+
+    <div class="image-section">
+      <img src="https://via.placeholder.com/300x300.png?text=My+Photo" alt="Profile Picture">
+    </div>
+  </section>
+
+  <!-- ====== Footer ====== -->
+  <footer>
+    © 2025 Elman Ahmed Emil | Connect with me on GitHub & LinkedIn
+  </footer>
+</body>
+</html>
